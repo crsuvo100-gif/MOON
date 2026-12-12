@@ -94,3 +94,7 @@ agent-edit
 moon_memory_*.db
 # IDE / editor
 .idea/
+
+# Local env / generated reports
+.venv/
+reports/

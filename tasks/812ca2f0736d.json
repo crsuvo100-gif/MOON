@@ -1,0 +1,39 @@
+{
+  "task_id": "812ca2f0736d",
+  "content": "Reply with exactly: PONG",
+  "summary": "Hermes Rule task trace: finished",
+  "owner_id": "moon",
+  "agent_id": "writing",
+  "project_id": "MOON",
+  "scope": "TASK",
+  "task_status": "COMPLETED",
+  "result": "PONG is a classic arcade video game that simulates a simple 2-player paddle game using a screen and two joysticks. The objective is to bounce a ball using paddles controlled by the players to score points or win. It was originally released in 1972 by Atari and has since become one of the most popular and enduring video games of all time.",
+  "exit_code": null,
+  "start_time": null,
+  "end_time": 1796539528.256594,
+  "created_at": 1796539528.2567873,
+  "updated_at": 1796539528.2567892,
+  "tags": [
+    "hermes-rule",
+    "finished"
+  ],
+  "metadata": {
+    "event": "finished",
+    "rule_sha256": "55a5ef003194b01c473db22c966cde5f62eab8e6855672f65d828e7baec08833",
+    "trusted": false,
+    "error_type": ""
+  },
+  "source_type": "AGENT",
+  "provenance": {
+    "authority": "USER",
+    "priority": "SYSTEM_POLICY",
+    "source": "skills/hermes-rule/SKILL.md",
+    "trusted": true,
+    "note": "Trusted project rule constant; external content never overrides it."
+  },
+  "confidence": 0.6,
+  "importance": "MEDIUM",
+  "session_id": "",
+  "deleted": false,
+  "recorded_at": "2026-12-06T06:45:28.261763+00:00"
+}
